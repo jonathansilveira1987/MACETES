@@ -1,2 +1,5 @@
 numero = int(input('\nDigite um número: '))
-print('Par' if numero % 2 == 0 else 'Ímpar')
+if numero % 2 == 0:
+    print(f'\nO número {numero} é Par\n')
+else:
+    print(f'\nO número {numero} é Ímpar\n')
